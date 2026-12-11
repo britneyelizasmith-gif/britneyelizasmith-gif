@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Britney Smith
 
-<!--
-**britneyelizasmith-gif/britneyelizasmith-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a UK-based student and systems builder currently completing **Harvard CS50x** alongside an **Access to Higher Education** course, building practical web interfaces, Python scripts, and workflow automations.
 
-Here are some ideas to get you started:
+- **Currently Studying:** Harvard CS50x (Computer Science & Python), Access to Higher Education & GCSE Mathematics
+- **Focus Areas:** Web Development, Workflow Automation, Data Organisation & Problem Solving
+- **Certificates & Portfolio:** [britneyelizasmith-gif.github.io](https://britneyelizasmith-gif.github.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Technical Stack
+- **Languages:** Python, C, HTML, CSS, JavaScript, SQL
+- **Tools & Platforms:** Git, GitHub, VS Code, Google Sheets, Workflow Automation
+
+---
+
+### Featured Projects & Certifications
+| Project / Credential | Focus | Status |
+| :--- | :--- | :--- |
+| **Harvard CS50x** | Computer Science, C, Python, SQL & Web Foundations | In Progress |
+| **Portfolio & Certificates Hub** | Live showcase of completed courses and builds | Coming Soon |
